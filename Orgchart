@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Black Box LLC — Org Chart</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 60px 40px;
+    }
+    h1 {
+      font-size: 18px;
+      color: #2E4057;
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 48px;
+    }
+    .chart {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+    .box {
+      background: #2E4057;
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 20px 40px;
+      text-align: center;
+      min-width: 320px;
+    }
+    .box .name {
+      font-size: 17px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+    .box .title {
+      font-size: 13px;
+      color: #a8c0d6;
+      line-height: 1.6;
+    }
+    .arrow {
+      width: 2px;
+      height: 40px;
+      background: #2E4057;
+      position: relative;
+    }
+    .arrow::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-left: 7px solid transparent;
+      border-right: 7px solid transparent;
+      border-top: 10px solid #2E4057;
+    }
+    .box2 {
+      background: #f0f4f8;
+      border: 2px solid #2E4057;
+      color: #2E4057;
+      border-radius: 6px;
+      padding: 20px 40px;
+      text-align: center;
+      min-width: 320px;
+    }
+    .box2 .name {
+      font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #2E4057;
+    }
+    .box2 .title {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+    }
+    .footer {
+      margin-top: 48px;
+      font-size: 11px;
+      color: #aaa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>PROJECT BLACK BOX LLC</h1>
+  <div class="subtitle">Organizational Structure — February 2026</div>
+
+  <div class="chart">
+    <div class="box">
+      <div class="name">Andrew Woodward SR</div>
+      <div class="title">
+        Sole Member &amp; Manager<br/>
+        Principal Investigator<br/>
+        100% Ownership
+      </div>
+    </div>
+
+    <div class="arrow"></div>
+
+    <div class="box2">
+      <div class="name">All Operations</div>
+      <div class="title">
+        Research &amp; Development · Architecture · Legal · Finance<br/>
+        TruthGate Design, Build &amp; Deployment · IP Protection<br/>
+        Business Development · Public Communications
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Single-member LLC · Texas File #805940503 · Formed March 11, 2025<br/>
+    No Board of Directors · No additional personnel<br/>
+    © 2026 Project Black Box LLC. All Rights Reserved.
+  </div>
+</body>
+</html>
